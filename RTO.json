@@ -27,7 +27,7 @@
    "M456B/PINOUTS/1975 - M456B - 456-04-006 - DUAL MIXDOWN MODULE CONNECTOR REAR VIEW.pinout.json",
    "M456B/PINOUTS/1975 - M456B - 456-04-006 - XDOWN MODULE CONNECTOR REAR VIEW.pinout.json"
   ],
-  "sheet": "Engineering/RTO-144/M456B/M456B.rto144.json",
+  "sheet": "WBSps.ca/Github.WardBeckSystems/MODULES/ROUTING/MODULES.ROUTING.M456B-Dual-Mixdown-Module/PINOUTS/M456B.rto144.json",
   "sheet_agrees": null
  },
  "pins": [
