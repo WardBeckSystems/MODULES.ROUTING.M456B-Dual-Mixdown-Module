@@ -15,6 +15,8 @@ Ward-Beck Systems M456B, 1975|8. Wiki page: [M456B on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1975 - M456B - P4.jpg](MANUALS/1975%20-%20M456B%20-%20P4.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
